@@ -103,5 +103,11 @@ This repository builds upon [MoBE](https://github.com/inclusionAI/MoBE). We than
 
 ## Citation
 
-<!-- TODO: Add the paper citation. -->
+@inproceedings{cao2026shared,
+  title={Shared Low-rank Basis Factorization for Data-free Mixture-of-Experts Compression},
+  author={Cao, Tianxiao and Shao, Jiahe and Qiu, Yuning and Atarashi, Kyohei and Kashima, Hisashi and Zhao, Qibin},
+  booktitle={Findings of the Association for Computational Linguistics: EMNLP 2026},
+  pages={39565--39581},
+  year={2026}
+}
 
